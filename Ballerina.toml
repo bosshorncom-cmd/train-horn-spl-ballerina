@@ -1,0 +1,9 @@
+[package]
+org = "horngunnotes"
+name = "train_horn_spl"
+version = "1.0.0"
+distribution = "2201.14.2"
+authors = ["Horn Guns"]
+keywords = ["acoustics", "sound", "spl", "iso9613", "a-weighting", "train horn"]
+repository = "https://github.com/bosshorncom-cmd/train-horn-spl-ballerina"
+license = ["MIT"]
